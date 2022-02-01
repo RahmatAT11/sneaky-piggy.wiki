@@ -58,27 +58,9 @@ Button dari unity digunakan sebagai tombol trigger untuk menaikkan level atau un
 
 # 4 Technical Design
 ## 4.1	Class Diagram
-
+![class diagram](https://github.com/RahmatAT11/sneaky-piggy/blob/production/Diagram/ClassDiagram1%20-%20Copy.jpg)
+![class diagram](https://github.com/RahmatAT11/sneaky-piggy/blob/production/Diagram/ClassDiagram1.jpg)
 
 ## 4.2	Activity Diagram
 
 
-
-# 5 Administrative Data
-## 5.1 Server
-| Item | Value |
-| ------ | ------ |
-| Host IP |  |
-| Domain Name |  |
-## 5.2 Storage
-| Item | Value |
-| ------ | ------ |
-| Host IP |  |
-| Domain Name |  |
-## 5.3 Other
-| Item | Value |
-| ------ | ------ |
-| Project ID |  |
-| Project Number | |
-| App ID |  |
-| Package Name |  |
