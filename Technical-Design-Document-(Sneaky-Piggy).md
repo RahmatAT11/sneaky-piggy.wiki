@@ -40,14 +40,6 @@ Game ini dibuat dengan menggunakan Unity2D game engine.
 
 # 3 Technical Feature
 
-## 3.1	Tap Screen
-Melakukan tap pada screen tap area untuk menambahkan gold
-### 3.1.1	Implementation 1 – Rect Transform
-Gameobject tapArea menggunakan komponen rect tranform sebagai area tap, 
-### 3.1.2	Implementation 2 – Text
-Gameobject tapArea menggunakan komponen text sebagai animasi jumlah text yang ditambahkan
-### 3.1.3  Selected Implementation
-Rect tranform dari unity digunakan untuk membuat sebuah area dari canvas dan text dari unity digunakan untuk menampilkan text dari gameobject tersebut
 
 ## 3.2	Resource
 Resource berupa level yang berisi komponen button untuk melakukan upgrade serta unlock resource
@@ -62,5 +54,5 @@ Button dari unity digunakan sebagai tombol trigger untuk menaikkan level atau un
 ![class diagram](https://github.com/RahmatAT11/sneaky-piggy/blob/production/Diagram/ClassDiagram1.jpg)
 
 ## 4.2	Activity Diagram
-
+![activity diagram](![class diagram](https://github.com/RahmatAT11/sneaky-piggy/blob/production/Diagram/activity.jpg))
 
